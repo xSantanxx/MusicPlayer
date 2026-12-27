@@ -1,0 +1,47 @@
+# Project executables
+/main
+/player
+/a.out
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Debug symbols and compiler caches
+*.dSYM/
+*.d
+*.gch
+*.pch
+*.pdb
+
+# Build directories
+/build/
+/out/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+compile_commands.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+
+# Local secrets
+.env
+.env.*
+song.mp3
