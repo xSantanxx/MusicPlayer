@@ -45,3 +45,7 @@ compile_commands.json
 .env
 .env.*
 song.mp3
+*.mp3
+
+list.cpp
+list
