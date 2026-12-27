@@ -49,3 +49,6 @@ song.mp3
 
 list.cpp
 list
+
+build/
+imgui.ini
